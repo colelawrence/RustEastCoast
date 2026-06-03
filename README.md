@@ -4,6 +4,8 @@ Alchemy v2 + Effect v4 infrastructure for redirecting:
 
 - `https://rusteastcoast.com/`
 - `https://www.rusteastcoast.com/`
+- `https://rusteastcoast.org/`
+- `https://www.rusteastcoast.org/`
 
 Both redirect with HTTP `301` to `https://linktr.ee/RustEastCoast`.
 

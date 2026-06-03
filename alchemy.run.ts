@@ -2,7 +2,12 @@ import * as Alchemy from "alchemy";
 import * as Cloudflare from "alchemy/Cloudflare";
 import * as Effect from "effect/Effect";
 
-const domains = ["rusteastcoast.com", "www.rusteastcoast.com"] as const;
+const domains = [
+  "rusteastcoast.com",
+  "www.rusteastcoast.com",
+  "rusteastcoast.org",
+  "www.rusteastcoast.org",
+] as const;
 const destination = "https://linktr.ee/RustEastCoast";
 
 export default Alchemy.Stack(
