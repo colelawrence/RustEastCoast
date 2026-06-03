@@ -20,4 +20,5 @@ jobs:
           bun-version: 1.3.14
       - run: bun install --frozen-lockfile
       - run: bun run typecheck
+      - run: bun alchemy cloudflare bootstrap --force
       - run: bun run deploy -- --yes

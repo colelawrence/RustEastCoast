@@ -23,4 +23,4 @@ Add this repository secret before relying on CI deploys:
 - `CLOUDFLARE_API_TOKEN`
 - `CLOUDFLARE_ACCOUNT_ID`
 
-The token needs permission to deploy Workers and attach custom domains for the `rusteastcoast.com` zone.
+The token needs permission to deploy Workers, attach custom domains for the `rusteastcoast.com` zone, and bootstrap the Alchemy Cloudflare state store.
