@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.*
+.alchemy/
+dist/
+.DS_Store

@@ -1,0 +1,23 @@
+{
+  "name": "rusteastcoast",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "alchemy deploy --stage prod",
+    "plan": "alchemy deploy --stage prod --dry-run",
+    "destroy": "alchemy destroy --stage prod",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@effect/platform-bun": "4.0.0-beta.74",
+    "@effect/platform-node": "4.0.0-beta.74",
+    "alchemy": "2.0.0-beta.51",
+    "effect": "4.0.0-beta.74"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260531.1",
+    "@types/bun": "latest",
+    "@types/node": "latest",
+    "typescript": "latest"
+  }
+}
